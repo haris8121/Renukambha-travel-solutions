@@ -1,4 +1,4 @@
-import { Phone, Mail, Instagram, MapPin } from 'lucide-react';
+import { Phone, Mail, MapPin } from 'lucide-react';
 
 const Footer = () => {
   const scrollToSection = (id: string) => {
@@ -118,18 +118,6 @@ const Footer = () => {
               </li>
 
               <li className="flex items-start gap-3">
-                <Instagram className="text-blue-400 flex-shrink-0 mt-1" size={18} />
-                <a
-                  href="https://instagram.com/Raj_kamba_r"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-gray-400 hover:text-white transition-colors"
-                >
-                  @Raj_kamba_r
-                </a>
-              </li>
-
-              <li className="flex items-start gap-3">
                 <MapPin className="text-blue-400 flex-shrink-0 mt-1" size={18} />
                 <span className="text-gray-400">
                   Karnataka & Neighboring States
@@ -147,14 +135,6 @@ const Footer = () => {
             </p>
 
             <div className="flex gap-4">
-              <a
-                href="https://instagram.com/Raj_kamba_r"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="bg-gray-800 hover:bg-blue-600 p-3 rounded-full transition-colors"
-              >
-                <Instagram size={20} />
-              </a>
               <a
                 href="tel:9731383880"
                 className="bg-gray-800 hover:bg-blue-600 p-3 rounded-full transition-colors"

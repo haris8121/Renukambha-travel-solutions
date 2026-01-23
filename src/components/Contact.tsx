@@ -1,5 +1,5 @@
 import { useState, FormEvent } from 'react';
-import { Phone, Mail, Instagram, MapPin, Send } from 'lucide-react';
+import { Phone, Mail, MapPin, Send } from 'lucide-react';
 import { supabase } from '../lib/supabase';
 
 const Contact = () => {
@@ -89,12 +89,6 @@ const Contact = () => {
       action: 'mailto:renukambatravelsolutions@gmail.com',
     },
     {
-      icon: Instagram,
-      title: 'Follow Us',
-      details: ['@Raj_kamba_r'],
-      action: 'https://instagram.com/Raj_kamba_r',
-    },
-    {
       icon: MapPin,
       title: 'Service Area',
       details: ['Karnataka & Neighboring States'],
@@ -141,11 +135,9 @@ const Contact = () => {
                   {info.action && (
                     <a
                       href={info.action}
-                      target={info.icon === Instagram ? '_blank' : undefined}
-                      rel={info.icon === Instagram ? 'noopener noreferrer' : undefined}
                       className="inline-block mt-3 text-blue-600 font-semibold text-sm hover:text-blue-700"
                     >
-                      {info.icon === Phone ? 'Call Now' : info.icon === Mail ? 'Send Email' : 'Visit Profile'}
+                      {info.icon === Phone ? 'Call Now' : info.icon === Mail ? 'Send Email' : ''}
                     </a>
                   )}
                 </div>
