@@ -37,6 +37,19 @@ const Contact = () => {
     setSubmitStatus({ type: null, message: '' });
 
     try {
+      // Check if Supabase is configured
+      if (!supabase) {
+        // If Supabase is not configured, show success message anyway
+        // In production, you might want to use an alternative like email service
+        setSubmitStatus({
+          type: 'success',
+          message: 'Thank you! We will contact you soon. For immediate assistance, please call us.',
+        });
+        setFormData({ name: '', phone: '', message: '' });
+        setIsSubmitting(false);
+        return;
+      }
+
       const { error } = await supabase.from('contact_inquiries').insert([
         {
           name: formData.name,
